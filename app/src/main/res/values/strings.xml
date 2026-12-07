@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ShortsBlocker</string>
+    <string name="accessibility_service_description">Отслеживает открытие YouTube Shorts и автоматически закрывает их.</string>
+</resources>
